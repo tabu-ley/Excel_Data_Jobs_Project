@@ -6,5 +6,5 @@ This is an excel Project Inspired by Luke Barousse Data set.
 ![Data Jobs Dashboard](dashboard.PNG)
 
 ## Salary Analysis  
-[Find the Salary Vs sKill Analysis here](Data_Jobs_Analysis)
+[Find the Salary Vs sKill Analysis here](Data_Jobs_Analysis)  
 ![Salary Vs Skill Analysis](<Data Jobs Analysis_Salalry vs Skill-1.png>)
